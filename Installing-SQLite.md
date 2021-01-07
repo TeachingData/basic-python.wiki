@@ -1,8 +1,8 @@
 For the first weeks of class we will use a public REPL to practice SQL/DB (using SQLite) - including a [Practice Assignment](https://repl.it/@jsgreenwell/SQLStatementPractice#main.sql) and a [JOIN Lecture](https://repl.it/@jsgreenwell/JoinLecture).
 
 You will need SQLite for assignments and SQLite Studio helps a great deal in testing/working on a DB directly. There are two parts to installing SQLite (we will use a REPL.it)
-1. [Installing SQLite Database](#SQLite_Database)
-2. [Installing the GUI: SQLite Studio](#SQLite_Studio)
+1. [Installing SQLite Database](#sqlite-database)
+2. [Installing the GUI: SQLite Studio](#sqlite-studio)
 
 -----
 
