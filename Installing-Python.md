@@ -1,8 +1,8 @@
 # Installing Python
 <sup><sub>Using an IDE is recommended for this course. [PyCharm](https://www.jetbrains.com/help/pycharm/installation-guide.html) is a good choice through the Github Education Pack but there are also many other good choices so those install instructions will not be included.</sub></sup>
 
-1. Installing [Python on Apple](#Apple_Install)
-2. Installing [Python on Windows](#Windows_Install)
+1. Installing [Python on Apple](#apple-install)
+2. Installing [Python on Windows](#windows-install)
 -----
 
 ## Apple Install
