@@ -24,12 +24,22 @@ Then to add Python 3 we just use:
 ````
 brew install python
 ````
-
 **That's it.** You can check if it is working by running `python3 --version` to see if that shows *Python 3.7* or greater.
+
 -----
 
 ## Windows Install
 
-// Add instructions here
+Though *nix systems are still the main machines of servers and data systems, Windows has been improving its use as a development platform. Meaning that you can now just install Python directly from the Windows store:
 
-If you want to install the recommended IDE (PyCharm) you can [follow the directions on their website](https://www.jetbrains.com/help/pycharm/installation-guide.html).
+1. Install the Python app - make sure it is the Python Foundation (free) one
+
+![Windows Store](https://raw.githubusercontent.com/TeachingData/class-reading-notes/main/Image_Files/MS_Store_Python.PNG)
+
+2. You can now check if the REPL is working
+
+![Python REPL](https://raw.githubusercontent.com/TeachingData/class-reading-notes/main/Image_Files/Python_3_9_program.PNG)
+
+3. Also using Powershell (not command prompt) you can check if its works from the command line (and see the version). Note: if you have multiple versions the standard way is to set the pathname of one to "python" and the other "python3".
+
+![commandline](https://raw.githubusercontent.com/TeachingData/class-reading-notes/main/Image_Files/Python_3_commandline.PNG)
