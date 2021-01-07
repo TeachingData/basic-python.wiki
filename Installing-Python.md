@@ -1,8 +1,17 @@
-### Installing Python and PyCharm
+# Installing Python
+<sup><sub>Using an IDE is recommended for this course. [PyCharm](https://www.jetbrains.com/help/pycharm/installation-guide.html) is a good choice through the Github Education Pack but there are also many other good choices so those install instructions will not be included.</sub></sup>
 
-<ins>**Installing Python on Macbooks/iMacs:**</ins>
+1. Installing [Python on Apple](#Apple_Install)
+2. Installing [Python on Windows](#Windows_Install)
+-----
 
-These already have at least Python 2.7, which are part of their systems use and should be left alone, so we will focus on installing Python 3 with [homebrew](https://brew.sh/#install) (the easiest and best method) - if you have homebrew you can skip to the "brew" commands. First Open **Terminal** then run the following two commands to add homebrew. Note the first one will walk you through the installation and can take a minute while the 2nd just adds Homebrew to your PATH:
+## Apple Install
+
+Macbooks & iMacs already have at least Python 2.7, their partial built on them so it should be left alone, but most still require installing Python 3 separately. The easiest and best method is to use [homebrew](https://brew.sh/#install). Start, by opening **Terminal** 
+
+![Terminal](https://github.com/TeachingData/class-reading-notes/blob/main/Image_Files/Mac_Finder_Terminal.PNG?raw=true)
+
+then run the following two commands to add homebrew. Note the first one will walk you through the installation and can take a minute while the 2nd just adds Homebrew to your PATH:
 
 ````
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
@@ -16,10 +25,10 @@ Then to add Python 3 we just use:
 brew install python
 ````
 
-That's it. You can check if it is working by running `python3 --version` to see if that shows *Python 3.9* (or whatever the latest is). Then just follow the instructions for [installing PyCharm](https://www.jetbrains.com/help/pycharm/installation-guide.html) if you wish to use 
-that as your IDE (its recommended).
+**That's it.** You can check if it is working by running `python3 --version` to see if that shows *Python 3.7* or greater.
+-----
 
-<ins>**Installing Python on Windows**</ins>
+## Windows Install
 
 // Add instructions here
 
