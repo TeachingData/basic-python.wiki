@@ -1,4 +1,4 @@
-Welcome to the Data Engineering Class wiki.
+## Welcome to the Data Engineering Class wiki.
 
 ![Data Engineering](https://raw.githubusercontent.com/TeachingData/class-reading-notes/main/Image_Files/DataEngineering.PNG)
 
